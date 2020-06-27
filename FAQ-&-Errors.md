@@ -34,5 +34,7 @@
 * Attach player attack move to `a` in the in-game settings.
 
 
-* Other tips : The bot is not compatible with **Windows 7** yet, and your client needs to be in **English**
+#### Other tips:
+
+* The bot is not compatible with **Windows 7** yet, and your client needs to be in **English**
 * If the bot is still stuck please `#developer` on discord ! 
