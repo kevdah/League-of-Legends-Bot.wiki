@@ -5,7 +5,7 @@
 # Welcome to the LeagueBot wiki!
 
 
-### [How to make it work](https://github.com/Skinz3/League-Of-Legends-BOT/wiki/How-to-make-it-work)
+### [How to make it work](https://github.com/kevdah/League-of-Legends-Bot/wiki/How-to-make-it-work)
 
 ### [FAQ & Errors](https://github.com/Skinz3/League-Of-Legends-BOT/wiki/FAQ)
 
