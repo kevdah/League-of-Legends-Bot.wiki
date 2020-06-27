@@ -5,6 +5,7 @@
    ### Now go to this screen: 
    ![alt text](https://puu.sh/FyhP1/9c3a9c8aac.png) </br>
    ### Start `\Binaries\LeagueBot.exe` as Administrator.
-   ### Type `startCoop`
+   ### champlist.txt will be generated in Binaries folder, fill it with 1-3 champion names (ranged champs work best).
+   ### Type `StartCoop`
 
-   If you have any issue, please check the [FAQ](https://github.com/Skinz3/League-Of-Legends-BOT/wiki/FAQ) or contact us on discord.
+   If you have any issue, please check the [FAQ](https://github.com/kevdah/League-Of-Legends-BOT/wiki/FAQ-&-errors) or contact us on discord.
