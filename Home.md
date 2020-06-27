@@ -7,6 +7,4 @@
 
 ### [How to make it work](https://github.com/kevdah/League-of-Legends-Bot/wiki/How-to-make-it-work)
 
-### [FAQ & Errors](https://github.com/Skinz3/League-Of-Legends-BOT/wiki/FAQ)
-
-### [Api Documentation](https://github.com/Skinz3/League-Of-Legends-BOT/wiki/Api-Documentation)
+### [FAQ & Errors](https://github.com/kevdah/League-of-Legends-Bot/wiki/FAQ-&-Errors)
