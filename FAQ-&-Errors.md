@@ -3,6 +3,18 @@
 * This league of legends bot will is totally free and opensource. 
 
 
+### The bot is walking around botlane without casting spells or following minions / attacking enemies.
+
+* Download GIMP
+* Go ingame, make your way to ally minions, enemy minions, enemy character
+* Press PRT SCR on your keyboard
+* Start GIMP, press CTRL + V
+* Crop out a few pixels (the two middle pixels of ally and enemy minion healthbars, about 10 pixels wide)
+* Export all the images to `Images\Game\[imagename].png`
+* Restart bot and game
+* Note that the bot console window now should display several green messages saying "<DETECTION>", if you have successfully cropped the screenshots. If not, repeat from the beginning.
+
+
 #### The bot is stuck at `Waiting for the game to load` or `Finding Match` what can i do ?
 
 * Ensure that you have completed all of the client configuration steps [here](https://github.com/Skinz3/League-Of-Legends-BOT/blob/master/Readme.md#installation). 
