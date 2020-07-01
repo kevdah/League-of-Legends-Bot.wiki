@@ -10,7 +10,7 @@
 * Press PRT SCR on your keyboard
 * Start GIMP, press CTRL + V
 * Crop out a few pixels (the two middle pixels of ally and enemy minion healthbars, about 10 pixels wide)
-* Export all the images to `Images\Game\[imagename].png`
+* Export all the images to `Binaries\Images\Game\[imagename].png`
 * Restart bot and game
 * Note that the bot console window now should display several green messages saying "<DETECTION>", if you have successfully cropped the screenshots. If not, repeat from the beginning.
 
