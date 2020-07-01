@@ -12,7 +12,7 @@
 * Crop out a few pixels (the two middle pixels of ally and enemy minion healthbars, about 10 pixels wide)
 * Export all the images to `Binaries\Images\Game\[imagename].png`
 * Restart bot and game
-* Note that the bot console window now should display several green messages saying "<DETECTION>", if you have successfully cropped the screenshots. If not, repeat from the beginning.
+* Note that the bot console window now should display several green messages saying `<DETECTION>`, if you have successfully cropped the screenshots. If not, repeat from the beginning.
 
 
 #### The bot is stuck at `Waiting for the game to load` or `Finding Match` what can i do ?
